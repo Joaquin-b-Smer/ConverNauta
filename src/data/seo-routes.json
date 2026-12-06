@@ -1,0 +1,769 @@
+{
+  "siteUrl": "https://convernauta.joapps.com.ar",
+  "routes": [
+    {
+      "id": "home",
+      "esPath": "/",
+      "enPath": "/en",
+      "category": "all",
+      "es": {
+        "shortLabel": "Inicio",
+        "pill": "Suite Multimedia 100% Local • JoApps",
+        "title": "ConverNauta by JoApps — Conversor Multimedia 100% Local (Imágenes, Video y Audio)",
+        "description": "Convierte imágenes (HEIC, PNG, JPG, WebP, AVIF), videos (MP4, WebM, GIF) y audio (MP3, WAV, OGG, FLAC) 100% en tu navegador, gratis, sin registro y sin subir archivos.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "Imágenes, Video y Audio",
+        "h1After": " sin registros ni esperas.",
+        "subtitle": "Suelta cualquier archivo y ConverNauta detecta automáticamente qué es (incluso por firma binaria) para mostrarte los mejores formatos, presets inteligentes y compresión 100% en tu navegador.",
+        "faqs": [
+          {
+            "q": "¿ConverNauta sube mis archivos a algún servidor?",
+            "a": "No. Todo el procesamiento ocurre 100% localmente dentro de tu navegador usando HTML5 Canvas, WebAudio y FFmpeg.wasm. Tus fotos, audios y videos nunca salen de tu dispositivo."
+          },
+          {
+            "q": "¿Qué formatos de imagen, video y audio soporta?",
+            "a": "Detecta automáticamente imágenes (HEIC de iPhone, JPG, PNG, WebP, AVIF, GIF, BMP, ICO, SVG), videos (MP4, WebM, MOV, MKV, AVI) y audio (MP3, WAV, OGG, M4A, FLAC, OPUS), incluyendo conversiones cruzadas como Video a MP3 o Video a GIF."
+          },
+          {
+            "q": "¿Tiene límite de archivos diarios o marcas de agua?",
+            "a": "Ninguno. Al ejecutarse en tu propio dispositivo, ConverNauta es 100% gratuito, sin límites diarios artificiales, sin registro y sin marcas de agua."
+          },
+          {
+            "q": "¿Puedo convertir varios archivos mezclados a la vez?",
+            "a": "Sí. Puedes soltar un lote mixto con fotos, videos y audios juntos o pegar imágenes con Ctrl+V, convertir todo con un clic y descargar el resultado empaquetado en un archivo .ZIP."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "Home",
+        "pill": "100% Local Media Suite • JoApps",
+        "title": "ConverNauta by JoApps — 100% Local Browser Media Converter (Image, Video & Audio)",
+        "description": "Convert images (HEIC, PNG, JPG, WebP, AVIF), videos (MP4, WebM, GIF), and audio (MP3, WAV, OGG, FLAC) 100% in your browser. Free, private, zero server uploads.",
+        "h1Before": "Convert ",
+        "h1Highlight": "Images, Video & Audio",
+        "h1After": " with zero sign-up or wait.",
+        "subtitle": "Drop any file and ConverNauta automatically detects what it is (even via binary signature) to show the best formats, smart presets, and compression 100% inside your browser.",
+        "faqs": [
+          {
+            "q": "Does ConverNauta upload my files to any server?",
+            "a": "Never. All conversions run 100% locally inside your browser using HTML5 Canvas, WebAudio, and FFmpeg.wasm. Your photos, audio, and videos never leave your device."
+          },
+          {
+            "q": "Which image, video, and audio formats are supported?",
+            "a": "ConverNauta auto-detects images (iPhone HEIC, JPG, PNG, WebP, AVIF, GIF, BMP, ICO, SVG), videos (MP4, WebM, MOV, MKV, AVI), and audio (MP3, WAV, OGG, M4A, FLAC, OPUS), including cross-media conversions like Video to MP3 or Animated GIF."
+          },
+          {
+            "q": "Are there daily conversion limits or watermarks?",
+            "a": "None at all. Because everything runs locally on your device, ConverNauta is completely free with no daily caps, no sign-up, and no watermarks."
+          },
+          {
+            "q": "Can I batch convert mixed files at once?",
+            "a": "Yes. Drop mixed images, videos, and audio files together—or paste with Ctrl+V—convert everything in one click, and download all results in a single .ZIP archive."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heic-to-jpg",
+      "esPath": "/heic-a-jpg",
+      "enPath": "/en/heic-to-jpg",
+      "category": "image",
+      "presetId": "img-heic-jpg",
+      "targetFormat": "jpg",
+      "es": {
+        "shortLabel": "HEIC a JPG",
+        "pill": "Conversor HEIC 100% Local • JoApps",
+        "title": "Convertir HEIC a JPG Gratis y Sin Subir Archivos — ConverNauta",
+        "description": "Convierte fotos HEIC y HEIF de iPhone a JPG al instante en tu navegador con privacidad total, sin límites diarios y con descarga en ZIP.",
+        "h1Before": "Convierte fotos ",
+        "h1Highlight": "HEIC de iPhone a JPG",
+        "h1After": " 100% en tu navegador.",
+        "subtitle": "Transforma tus fotos .HEIC o .HEIF en imágenes JPG compatibles con Windows, Android y cualquier web sin subir tus fotos personales a ningún servidor.",
+        "faqs": [
+          {
+            "q": "¿Cómo convertir fotos HEIC de iPhone a JPG sin subirlas a internet?",
+            "a": "Solo arrastra tus archivos .HEIC a ConverNauta. El decodificador local convierte cada imagen a JPG directamente en la memoria de tu navegador con privacidad absoluta."
+          },
+          {
+            "q": "¿Se pierden los datos de ubicación GPS al convertir HEIC a JPG?",
+            "a": "ConverNauta limpia automáticamente los metadatos EXIF/GPS sensibles al exportar, protegiendo tu privacidad antes de compartir tus fotos."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "HEIC to JPG",
+        "pill": "100% Local HEIC Converter • JoApps",
+        "title": "Convert HEIC to JPG Free & Private in Browser — ConverNauta",
+        "description": "Convert iPhone HEIC and HEIF photos to universal JPG instantly in your browser with zero uploads, no limits, and batch ZIP download.",
+        "h1Before": "Convert iPhone ",
+        "h1Highlight": "HEIC to JPG",
+        "h1After": " 100% locally in your browser.",
+        "subtitle": "Turn Apple .HEIC and .HEIF photos into universally compatible JPG images without uploading your personal pictures to any cloud server.",
+        "faqs": [
+          {
+            "q": "How do I convert iPhone HEIC photos to JPG privately?",
+            "a": "Drop your .HEIC files into ConverNauta. Our local browser decoder converts each photo directly on your device without sending anything over the network."
+          },
+          {
+            "q": "Does converting HEIC to JPG remove GPS location metadata?",
+            "a": "Yes. ConverNauta automatically strips sensitive EXIF and GPS metadata by default so your images are safe to share anywhere."
+          }
+        ]
+      }
+    },
+    {
+      "id": "png-to-webp",
+      "esPath": "/png-a-webp",
+      "enPath": "/en/png-to-webp",
+      "category": "image",
+      "presetId": "img-web-opt",
+      "targetFormat": "webp",
+      "es": {
+        "shortLabel": "PNG a WebP",
+        "pill": "Optimización Web 100% Local • JoApps",
+        "title": "Convertir PNG a WebP Gratis (Reduce hasta 80% el peso) — ConverNauta",
+        "description": "Convierte imágenes PNG a WebP manteniendo transparencia y nitidez, con comparador visual Antes/Después y procesamiento local instantáneo.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "PNG a WebP",
+        "h1After": " y acelera tu sitio web.",
+        "subtitle": "Reduce hasta un 80% el peso de tus imágenes manteniendo la transparencia y comparando la calidad Antes/Después en tiempo real.",
+        "faqs": [
+          {
+            "q": "¿PNG a WebP mantiene el fondo transparente?",
+            "a": "Sí. WebP soporta canal alfa completo, por lo que tus logos e ilustraciones PNG conservan la transparencia pesando mucho menos."
+          },
+          {
+            "q": "¿Cuál es la calidad recomendada para WebP en páginas web?",
+            "a": "Entre 80% y 85% ofrece el mejor equilibrio entre nitidez visual y mejora de velocidad (Core Web Vitals / PageSpeed)."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "PNG to WebP",
+        "pill": "100% Local Web Optimization • JoApps",
+        "title": "Convert PNG to WebP Free (Shrink Size up to 80%) — ConverNauta",
+        "description": "Convert PNG images to lightweight WebP preserving transparency, with Before/After visual comparison and instant browser-side conversion.",
+        "h1Before": "Convert ",
+        "h1Highlight": "PNG to WebP",
+        "h1After": " and speed up your website.",
+        "subtitle": "Cut image file sizes by up to 80% while keeping full transparency and inspecting Before/After quality side by side.",
+        "faqs": [
+          {
+            "q": "Does PNG to WebP keep transparent backgrounds?",
+            "a": "Yes. WebP supports full alpha transparency, keeping crisp transparent edges at a fraction of the original PNG file size."
+          },
+          {
+            "q": "What quality setting is best for WebP on the web?",
+            "a": "80% to 85% delivers the sweet spot between visual crispness and fast Core Web Vitals loading times."
+          }
+        ]
+      }
+    },
+    {
+      "id": "webp-to-jpg",
+      "esPath": "/webp-a-jpg",
+      "enPath": "/en/webp-to-jpg",
+      "category": "image",
+      "presetId": "img-jpg-universal",
+      "targetFormat": "jpg",
+      "es": {
+        "shortLabel": "WebP a JPG",
+        "pill": "Conversor de Imágenes Local • JoApps",
+        "title": "Convertir WebP a JPG Gratis y al Instante — ConverNauta",
+        "description": "Pasa imágenes WebP descargadas de internet a formato JPG universal en milisegundos, por lotes y sin subir nada a servidores.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "WebP a JPG",
+        "h1After": " en milisegundos.",
+        "subtitle": "Transforma imágenes .webp en archivos JPG compatibles con Word, PowerPoint, Photoshop y redes sociales sin perder calidad.",
+        "faqs": [
+          {
+            "q": "¿Por qué convertir WebP a JPG?",
+            "a": "Aunque WebP es ideal para navegadores, muchos editores, plataformas antiguas y formularios solo aceptan JPG. ConverNauta lo convierte al instante en tu dispositivo."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "WebP to JPG",
+        "pill": "Local Image Converter • JoApps",
+        "title": "Convert WebP to JPG Free & Instantly — ConverNauta",
+        "description": "Turn WebP images into universal JPG files in milliseconds with batch ZIP download and zero server uploads.",
+        "h1Before": "Convert ",
+        "h1Highlight": "WebP to JPG",
+        "h1After": " in milliseconds.",
+        "subtitle": "Convert .webp images into universally accepted JPG files for Office, editors, and social platforms right inside your browser.",
+        "faqs": [
+          {
+            "q": "Why convert WebP to JPG?",
+            "a": "Many legacy apps, upload forms, and desktop tools still require JPG. ConverNauta converts single files or full batches locally in milliseconds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "webp-to-png",
+      "esPath": "/webp-a-png",
+      "enPath": "/en/webp-to-png",
+      "category": "image",
+      "targetFormat": "png",
+      "es": {
+        "shortLabel": "WebP a PNG",
+        "pill": "Conversor Sin Pérdida • JoApps",
+        "title": "Convertir WebP a PNG con Transparencia Gratis — ConverNauta",
+        "description": "Convierte archivos WebP a PNG sin pérdida conservando el fondo transparente 100% en tu navegador.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "WebP a PNG",
+        "h1After": " conservando transparencia.",
+        "subtitle": "Exporta imágenes WebP a PNG sin compresión con pérdida, ideal para diseño gráfico, presentaciones y edición.",
+        "faqs": [
+          {
+            "q": "¿Se conserva el fondo transparente al pasar de WebP a PNG?",
+            "a": "Sí, el canal alfa transparente se mantiene intacto en el archivo PNG resultante."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "WebP to PNG",
+        "pill": "Lossless Image Converter • JoApps",
+        "title": "Convert WebP to PNG with Transparency Free — ConverNauta",
+        "description": "Convert WebP files to lossless PNG preserving transparent backgrounds 100% locally in your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "WebP to PNG",
+        "h1After": " keeping full transparency.",
+        "subtitle": "Export WebP graphics to lossless PNG for design software, presentations, and crisp editing.",
+        "faqs": [
+          {
+            "q": "Does WebP to PNG preserve transparent backgrounds?",
+            "a": "Yes, full alpha channel transparency is preserved cleanly in the exported PNG."
+          }
+        ]
+      }
+    },
+    {
+      "id": "jpg-to-png",
+      "esPath": "/jpg-a-png",
+      "enPath": "/en/jpg-to-png",
+      "category": "image",
+      "targetFormat": "png",
+      "es": {
+        "shortLabel": "JPG a PNG",
+        "pill": "Conversor de Imágenes Local • JoApps",
+        "title": "Convertir JPG a PNG Online Gratis y Privado — ConverNauta",
+        "description": "Convierte imágenes JPG o JPEG a formato PNG sin pérdida al instante y sin subir archivos a la nube.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "JPG a PNG",
+        "h1After": " sin pérdida y al instante.",
+        "subtitle": "Pasa tus fotografías JPG o JPEG a PNG con opción de redimensionado y limpieza automática de metadatos EXIF.",
+        "faqs": [
+          {
+            "q": "¿Puedo convertir varios JPG a PNG y bajarlos juntos?",
+            "a": "Sí. Suelta todas tus fotos JPG juntas, presiona Convertir todo y descarga el paquete completo en un archivo .ZIP."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "JPG to PNG",
+        "pill": "Local Image Converter • JoApps",
+        "title": "Convert JPG to PNG Online Free & Private — ConverNauta",
+        "description": "Convert JPG or JPEG images to lossless PNG instantly inside your browser with zero uploads.",
+        "h1Before": "Convert ",
+        "h1Highlight": "JPG to PNG",
+        "h1After": " losslessly and instantly.",
+        "subtitle": "Turn JPG or JPEG photos into PNG files with optional resizing and automatic EXIF metadata stripping.",
+        "faqs": [
+          {
+            "q": "Can I convert multiple JPGs to PNG at once?",
+            "a": "Yes. Drop all your JPG files together, hit Convert all, and download every PNG inside one .ZIP file."
+          }
+        ]
+      }
+    },
+    {
+      "id": "image-to-ico",
+      "esPath": "/imagen-a-ico",
+      "enPath": "/en/image-to-ico",
+      "category": "image",
+      "presetId": "img-favicon",
+      "targetFormat": "ico",
+      "es": {
+        "shortLabel": "Imagen a ICO",
+        "pill": "Generador de Favicon Local • JoApps",
+        "title": "Convertir Imagen a ICO (Favicon 256×256) Gratis — ConverNauta",
+        "description": "Crea archivos .ico cuadrados de 256×256 desde PNG, JPG, WebP o SVG al instante en tu navegador.",
+        "h1Before": "Crea tu ",
+        "h1Highlight": "Favicon .ICO",
+        "h1After": " desde cualquier imagen.",
+        "subtitle": "Recorta y exporta automáticamente PNG, JPG, SVG o WebP en formato Windows/Web .ICO de 256×256 píxeles.",
+        "faqs": [
+          {
+            "q": "¿Qué tamaño genera el conversor a ICO?",
+            "a": "Genera un archivo .ico estándar de 256×256 con transparencia intacta, compatible con todos los navegadores y escritorios Windows."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "Image to ICO",
+        "pill": "Local Favicon Generator • JoApps",
+        "title": "Convert Image to ICO (256×256 Favicon) Free — ConverNauta",
+        "description": "Generate crisp 256×256 .ico favicon files from PNG, JPG, WebP, or SVG directly in your browser.",
+        "h1Before": "Create your ",
+        "h1Highlight": ".ICO Favicon",
+        "h1After": " from any image.",
+        "subtitle": "Automatically square-crop and export PNG, JPG, SVG, or WebP into a valid 256×256 .ICO icon file.",
+        "faqs": [
+          {
+            "q": "What dimensions does the ICO converter output?",
+            "a": "It exports a standard 256×256 PNG-backed .ico file preserving transparency for browsers and Windows apps."
+          }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp-sticker",
+      "esPath": "/sticker-whatsapp",
+      "enPath": "/en/whatsapp-sticker",
+      "category": "image",
+      "presetId": "img-whatsapp-sticker",
+      "targetFormat": "webp",
+      "es": {
+        "shortLabel": "Sticker WhatsApp",
+        "pill": "Preset WhatsApp 512×512 • JoApps",
+        "title": "Convertir Imagen a Sticker de WhatsApp (512×512 WebP) — ConverNauta",
+        "description": "Ajusta cualquier foto o PNG transparente a 512×512 píxeles en WebP liviano listo para usar como sticker en WhatsApp.",
+        "h1Before": "Convierte tu foto en ",
+        "h1Highlight": "Sticker de WhatsApp",
+        "h1After": " (512×512).",
+        "subtitle": "Recorte cuadrado automático en WebP ligero y compatible con paquetes de stickers de WhatsApp, 100% privado en tu dispositivo.",
+        "faqs": [
+          {
+            "q": "¿Qué requisitos pide WhatsApp para los stickers?",
+            "a": "WhatsApp requiere formato WebP de exactamente 512×512 píxeles y bajo peso. Este preset aplica esas especificaciones con un solo clic."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "WhatsApp Sticker",
+        "pill": "512×512 Sticker Preset • JoApps",
+        "title": "Convert Image to WhatsApp Sticker (512×512 WebP) — ConverNauta",
+        "description": "Auto-crop any photo or transparent PNG into a lightweight 512×512 WebP sticker ready for WhatsApp.",
+        "h1Before": "Turn any image into a ",
+        "h1Highlight": "WhatsApp Sticker",
+        "h1After": " (512×512).",
+        "subtitle": "Automatic 512×512 square WebP export optimized for WhatsApp sticker packs, 100% locally on your device.",
+        "faqs": [
+          {
+            "q": "What format does WhatsApp require for stickers?",
+            "a": "WhatsApp requires 512×512 WebP images with small file size. This preset configures all requirements automatically."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mp4-to-mp3",
+      "esPath": "/mp4-a-mp3",
+      "enPath": "/en/mp4-to-mp3",
+      "category": "video",
+      "presetId": "vid-to-mp3",
+      "targetFormat": "mp3",
+      "es": {
+        "shortLabel": "MP4 a MP3",
+        "pill": "Extractor de Audio Local • JoApps",
+        "title": "Convertir MP4 a MP3 Gratis Sin Subir el Video — ConverNauta",
+        "description": "Extrae el audio en MP3 de cualquier video MP4, MOV o WebM directamente en tu navegador, con recorte de inicio/fin y calidad seleccionable.",
+        "h1Before": "Extrae audio ",
+        "h1Highlight": "MP4 a MP3",
+        "h1After": " sin subir tu video.",
+        "subtitle": "Convierte videos MP4, MOV, WebM o MKV en pistas MP3 limpias con selector de bitrate (96k a 320k) y recorte rápido por segundos.",
+        "faqs": [
+          {
+            "q": "¿Puedo extraer solo un fragmento del audio de un video?",
+            "a": "Sí. Abre Ajustes avanzados y define los segundos de Inicio y Fin para exportar exactamente el tramo que necesitas en MP3."
+          },
+          {
+            "q": "¿Por qué no tarda en subir el video?",
+            "a": "Porque ConverNauta procesa el video directamente en tu PC o celular con FFmpeg.wasm sin transferirlo por internet."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "MP4 to MP3",
+        "pill": "Local Audio Extractor • JoApps",
+        "title": "Convert MP4 to MP3 Free Without Uploading Video — ConverNauta",
+        "description": "Extract crisp MP3 audio from MP4, MOV, or WebM videos directly inside your browser with optional trim and bitrate selection.",
+        "h1Before": "Extract ",
+        "h1Highlight": "MP4 to MP3",
+        "h1After": " without uploading your video.",
+        "subtitle": "Convert MP4, MOV, WebM, or MKV videos into clean MP3 tracks with 96k–320k bitrate control and quick second-based trimming.",
+        "faqs": [
+          {
+            "q": "Can I extract only part of a video as MP3?",
+            "a": "Yes. Expand Advanced settings and enter Start and End seconds to export only the clip you need."
+          },
+          {
+            "q": "Why is there zero upload wait time?",
+            "a": "ConverNauta runs FFmpeg.wasm directly inside your browser so your video never leaves your computer or phone."
+          }
+        ]
+      }
+    },
+    {
+      "id": "video-to-gif",
+      "esPath": "/video-a-gif",
+      "enPath": "/en/video-to-gif",
+      "category": "video",
+      "presetId": "vid-to-gif",
+      "targetFormat": "gif",
+      "es": {
+        "shortLabel": "Video a GIF",
+        "pill": "Creador de GIF HD Local • JoApps",
+        "title": "Convertir Video a GIF Animado Gratis (Sin Marca de Agua) — ConverNauta",
+        "description": "Convierte MP4, WebM o MOV en GIFs animados nítidos con paleta optimizada, control de FPS y recorte rápido 100% en tu navegador.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "Video a GIF Animado",
+        "h1After": " sin marcas de agua.",
+        "subtitle": "Genera GIFs fluidos con paleta de colores HD, ajuste de FPS (6 a 24) y recorte rápido para compartir en chats y redes.",
+        "faqs": [
+          {
+            "q": "¿Cómo evitar que un GIF pese demasiado?",
+            "a": "Usa el recorte rápido (Trim) para dejar solo 3 a 8 segundos, mantén la resolución en 480p y ajusta los FPS entre 10 y 15."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "Video to GIF",
+        "pill": "Local HD GIF Maker • JoApps",
+        "title": "Convert Video to Animated GIF Free (No Watermark) — ConverNauta",
+        "description": "Turn MP4, WebM, or MOV clips into sharp animated GIFs with custom color palette, FPS control, and trimming right in your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "Video to Animated GIF",
+        "h1After": " with zero watermarks.",
+        "subtitle": "Create smooth GIFs with optimized HD palettes, 6–24 FPS control, and instant start/end trimming.",
+        "faqs": [
+          {
+            "q": "How do I keep my GIF file size small?",
+            "a": "Trim your clip to 3–8 seconds, keep resolution at 480p, and set FPS between 10 and 15 for crisp yet lightweight GIFs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "compress-video-whatsapp",
+      "esPath": "/comprimir-video-whatsapp",
+      "enPath": "/en/compress-video-whatsapp",
+      "category": "video",
+      "presetId": "vid-whatsapp",
+      "targetFormat": "mp4",
+      "es": {
+        "shortLabel": "Video WhatsApp",
+        "pill": "Compresor WhatsApp < 16 MB • JoApps",
+        "title": "Comprimir Video para WhatsApp (< 16 MB) Gratis — ConverNauta",
+        "description": "Reduce el peso de tu video a MP4 H.264 por debajo de 16 MB automáticamente en tu navegador para enviarlo por WhatsApp sin cortes.",
+        "h1Before": "Comprime videos para ",
+        "h1Highlight": "WhatsApp (< 16 MB)",
+        "h1After": " en 1 clic.",
+        "subtitle": "Calcula automáticamente el bitrate ideal en MP4 H.264 720p para que tu video sea liviano, nítido y 100% compatible con WhatsApp.",
+        "faqs": [
+          {
+            "q": "¿Cómo logra ConverNauta que el video pese menos de 16 MB?",
+            "a": "Lee la duración real de tu video y calcula automáticamente el bitrate de video y audio exacto para encajar dentro del peso objetivo en MB."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "WhatsApp Video",
+        "pill": "WhatsApp Compressor < 16 MB • JoApps",
+        "title": "Compress Video for WhatsApp (< 16 MB) Free — ConverNauta",
+        "description": "Automatically shrink your video to MP4 H.264 under 16 MB inside your browser so it sends smoothly on WhatsApp.",
+        "h1Before": "Compress videos for ",
+        "h1Highlight": "WhatsApp (< 16 MB)",
+        "h1After": " in 1 click.",
+        "subtitle": "Auto-calculates the ideal H.264 MP4 bitrate so your video stays sharp, compact, and ready to share on WhatsApp.",
+        "faqs": [
+          {
+            "q": "How does ConverNauta keep the video under 16 MB?",
+            "a": "It inspects your video duration and computes the exact target video and audio bitrate locally before encoding."
+          }
+        ]
+      }
+    },
+    {
+      "id": "compress-video-discord",
+      "esPath": "/comprimir-video-discord",
+      "enPath": "/en/compress-video-discord",
+      "category": "video",
+      "presetId": "vid-discord",
+      "targetFormat": "mp4",
+      "es": {
+        "shortLabel": "Video Discord",
+        "pill": "Compresor Discord < 10 MB • JoApps",
+        "title": "Comprimir Video para Discord (< 10 MB) Sin Nitro — ConverNauta",
+        "description": "Reduce cualquier clip MP4, MOV o WebM por debajo de 10 MB localmente en tu navegador para subirlo a Discord sin Nitro.",
+        "h1Before": "Ajusta tus clips para ",
+        "h1Highlight": "Discord (< 10 MB)",
+        "h1After": " sin Nitro.",
+        "subtitle": "Comprime gameplays y capturas a MP4 H.264 debajo del límite gratuito de Discord con recorte opcional y privacidad local.",
+        "faqs": [
+          {
+            "q": "¿Sirve para clips grabados con OBS, NVIDIA o consola?",
+            "a": "Sí, acepta MP4, MKV, WebM y MOV, los recodifica a MP4 H.264 compatible con el reproductor integrado de Discord y por debajo de 10 MB."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "Discord Video",
+        "pill": "Discord Compressor < 10 MB • JoApps",
+        "title": "Compress Video for Discord (< 10 MB) No Nitro — ConverNauta",
+        "description": "Shrink MP4, MOV, or WebM clips under Discord's 10 MB free upload cap locally inside your browser.",
+        "h1Before": "Shrink clips for ",
+        "h1Highlight": "Discord (< 10 MB)",
+        "h1After": " without Nitro.",
+        "subtitle": "Compress gameplay clips and screen recordings to Discord-friendly MP4 H.264 under 10 MB with optional trimming.",
+        "faqs": [
+          {
+            "q": "Does it work with OBS, ShadowPlay, or console clips?",
+            "a": "Yes. Drop MP4, MKV, WebM, or MOV files and ConverNauta encodes an embed-ready H.264 MP4 below 10 MB."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mp4-to-webm",
+      "esPath": "/mp4-a-webm",
+      "enPath": "/en/mp4-to-webm",
+      "category": "video",
+      "presetId": "vid-webm-web",
+      "targetFormat": "webm",
+      "es": {
+        "shortLabel": "MP4 a WebM",
+        "pill": "Video para Web • JoApps",
+        "title": "Convertir MP4 a WebM Gratis para Sitios Web — ConverNauta",
+        "description": "Convierte videos MP4 o MOV a formato WebM liviano optimizado para páginas web y portfolios 100% en tu navegador.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "MP4 a WebM",
+        "h1After": " optimizado para web.",
+        "subtitle": "Genera videos WebM livianos y rápidos de cargar para incrustar en sitios HTML5 sin depender de servicios externos.",
+        "faqs": [
+          {
+            "q": "¿Por qué usar WebM en sitios web?",
+            "a": "WebM ofrece excelente compresión abierta compatible con Chrome, Firefox, Edge y Safari moderno, reduciendo el ancho de banda de tu web."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "MP4 to WebM",
+        "pill": "Web Video Optimizer • JoApps",
+        "title": "Convert MP4 to WebM Free for Websites — ConverNauta",
+        "description": "Convert MP4 or MOV videos into lightweight WebM format optimized for HTML5 websites 100% in your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "MP4 to WebM",
+        "h1After": " optimized for the web.",
+        "subtitle": "Produce lightweight, fast-loading WebM videos ready for HTML5 embedding with zero server uploads.",
+        "faqs": [
+          {
+            "q": "Why convert MP4 to WebM for web pages?",
+            "a": "WebM is an open web video format that delivers smaller files and faster page loads across modern browsers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wav-to-mp3",
+      "esPath": "/wav-a-mp3",
+      "enPath": "/en/wav-to-mp3",
+      "category": "audio",
+      "presetId": "aud-mp3-share",
+      "targetFormat": "mp3",
+      "es": {
+        "shortLabel": "WAV a MP3",
+        "pill": "Conversor de Audio Local • JoApps",
+        "title": "Convertir WAV a MP3 Gratis y Sin Límites — ConverNauta",
+        "description": "Convierte archivos de audio WAV pesados a MP3 de 96k a 320k localmente en tu navegador, con recorte rápido y descarga ZIP.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "WAV a MP3",
+        "h1After": " liviano y de alta calidad.",
+        "subtitle": "Reduce hasta un 90% el peso de tus grabaciones WAV exportándolas a MP3 universal (192k o 320k) sin subir tus pistas.",
+        "faqs": [
+          {
+            "q": "¿Qué bitrate conviene al pasar de WAV a MP3?",
+            "a": "Para música recomendamos 192 kbps o 320 kbps; para podcasts o notas de voz, 96 kbps o 128 kbps en modo Mono ahorra muchísimo espacio."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "WAV to MP3",
+        "pill": "Local Audio Converter • JoApps",
+        "title": "Convert WAV to MP3 Free & Unlimited — ConverNauta",
+        "description": "Convert large WAV audio files to crisp 96k–320k MP3 locally in your browser with trimming and batch ZIP export.",
+        "h1Before": "Convert ",
+        "h1Highlight": "WAV to MP3",
+        "h1After": " fast and locally.",
+        "subtitle": "Shrink uncompressed WAV recordings by up to 90% into universally compatible MP3 files right inside your browser.",
+        "faqs": [
+          {
+            "q": "What bitrate should I choose for WAV to MP3?",
+            "a": "Choose 192–320 kbps for music, or 96–128 kbps Mono for voice memos and podcasts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mp3-to-wav",
+      "esPath": "/mp3-a-wav",
+      "enPath": "/en/mp3-to-wav",
+      "category": "audio",
+      "presetId": "aud-wav-studio",
+      "targetFormat": "wav",
+      "es": {
+        "shortLabel": "MP3 a WAV",
+        "pill": "Audio PCM Sin Pérdida • JoApps",
+        "title": "Convertir MP3 a WAV (PCM 16-bit) Instantáneo — ConverNauta",
+        "description": "Convierte MP3, OGG o M4A a WAV PCM 16-bit al instante usando WebAudio local en tu navegador, ideal para edición de audio y video.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "MP3 a WAV",
+        "h1After": " al instante con WebAudio.",
+        "subtitle": "Exportación PCM 16-bit sin compresión, súper rápida y lista para Premiere, DaVinci, Audacity o DAWs de música.",
+        "faqs": [
+          {
+            "q": "¿Por qué es tan rápida la conversión a WAV?",
+            "a": "ConverNauta utiliza el motor WebAudio nativo de tu navegador para decodificar y empaquetar PCM 16-bit en milisegundos."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "MP3 to WAV",
+        "pill": "Lossless PCM Audio • JoApps",
+        "title": "Convert MP3 to WAV (16-bit PCM) Instantly — ConverNauta",
+        "description": "Convert MP3, OGG, or M4A to uncompressed 16-bit PCM WAV instantly via local WebAudio—ideal for video & audio editors.",
+        "h1Before": "Convert ",
+        "h1Highlight": "MP3 to WAV",
+        "h1After": " instantly with WebAudio.",
+        "subtitle": "Blazing-fast 16-bit PCM WAV export ready for Premiere, DaVinci Resolve, Audacity, and music DAWs.",
+        "faqs": [
+          {
+            "q": "Why is MP3 to WAV conversion so fast?",
+            "a": "ConverNauta uses your browser's native WebAudio engine to decode and pack 16-bit PCM WAV locally in milliseconds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ogg-to-mp3",
+      "esPath": "/ogg-a-mp3",
+      "enPath": "/en/ogg-to-mp3",
+      "category": "audio",
+      "presetId": "aud-mp3-share",
+      "targetFormat": "mp3",
+      "es": {
+        "shortLabel": "OGG a MP3",
+        "pill": "Audios de WhatsApp y Juegos • JoApps",
+        "title": "Convertir OGG / OPUS (Audio de WhatsApp) a MP3 — ConverNauta",
+        "description": "Convierte notas de voz .ogg y .opus de WhatsApp a MP3 universal en tu navegador con privacidad 100% local.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "OGG / OPUS a MP3",
+        "h1After": " con privacidad total.",
+        "subtitle": "Ideal para notas de voz exportadas de WhatsApp y audios .ogg que necesitas reproducir en cualquier celular, auto o PC.",
+        "faqs": [
+          {
+            "q": "¿Funciona con notas de voz de WhatsApp (.opus / .ogg)?",
+            "a": "Sí. Solo arrastra el archivo descargado de WhatsApp y ConverNauta lo detecta automáticamente y lo convierte a MP3 sin subir tus conversaciones."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "OGG to MP3",
+        "pill": "WhatsApp Voice & OGG • JoApps",
+        "title": "Convert OGG / OPUS (WhatsApp Voice Notes) to MP3 — ConverNauta",
+        "description": "Convert WhatsApp .ogg and .opus voice messages into universal MP3 files privately in your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "OGG / OPUS to MP3",
+        "h1After": " completely privately.",
+        "subtitle": "Perfect for WhatsApp voice notes and .ogg tracks you need to play on any phone, car stereo, or desktop player.",
+        "faqs": [
+          {
+            "q": "Does it support WhatsApp .opus and .ogg voice notes?",
+            "a": "Yes. Drop your WhatsApp audio file and ConverNauta auto-detects and converts it to MP3 locally without uploading private messages."
+          }
+        ]
+      }
+    },
+    {
+      "id": "flac-to-mp3",
+      "esPath": "/flac-a-mp3",
+      "enPath": "/en/flac-to-mp3",
+      "category": "audio",
+      "presetId": "aud-mp3-share",
+      "targetFormat": "mp3",
+      "es": {
+        "shortLabel": "FLAC a MP3",
+        "pill": "Audio Hi-Fi a Universal • JoApps",
+        "title": "Convertir FLAC a MP3 320 kbps Gratis y Local — ConverNauta",
+        "description": "Transforma música en FLAC sin pérdida a MP3 de alta fidelidad (hasta 320 kbps) por lotes directamente en tu navegador.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "FLAC a MP3",
+        "h1After": " en alta fidelidad.",
+        "subtitle": "Lleva tu colección FLAC a cualquier reproductor o teléfono eligiendo bitrate de hasta 320 kbps sin subir tus archivos.",
+        "faqs": [
+          {
+            "q": "¿Puedo convertir álbumes FLAC enteros a la vez?",
+            "a": "Sí, selecciona todas las pistas FLAC juntas, elige 320 kbps en Ajustes avanzados y descárgalas todas juntas en un ZIP."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "FLAC to MP3",
+        "pill": "Hi-Fi to Universal Audio • JoApps",
+        "title": "Convert FLAC to MP3 320 kbps Free & Local — ConverNauta",
+        "description": "Batch convert lossless FLAC music into high-fidelity MP3 (up to 320 kbps) directly inside your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "FLAC to MP3",
+        "h1After": " in high fidelity.",
+        "subtitle": "Make your FLAC music library playable everywhere with up to 320 kbps MP3 encoding and zero uploads.",
+        "faqs": [
+          {
+            "q": "Can I convert a full FLAC album at once?",
+            "a": "Yes. Drop all FLAC tracks together, pick 320 kbps in Advanced settings, and export the entire album in a single ZIP."
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4a-to-mp3",
+      "esPath": "/m4a-a-mp3",
+      "enPath": "/en/m4a-to-mp3",
+      "category": "audio",
+      "presetId": "aud-mp3-share",
+      "targetFormat": "mp3",
+      "es": {
+        "shortLabel": "M4A a MP3",
+        "pill": "Grabaciones de iPhone y Mac • JoApps",
+        "title": "Convertir M4A (Notas de Voz iPhone) a MP3 Gratis — ConverNauta",
+        "description": "Convierte grabaciones .m4a de iPhone, Mac o Android a formato MP3 compatible con todos los dispositivos 100% local.",
+        "h1Before": "Convierte ",
+        "h1Highlight": "M4A a MP3",
+        "h1After": " al instante y sin subidas.",
+        "subtitle": "Convierte grabaciones de Notas de Voz de Apple (.m4a) en archivos MP3 universales con recorte rápido opcional.",
+        "faqs": [
+          {
+            "q": "¿Sirve para grabaciones de Notas de Voz de iPhone?",
+            "a": "Sí. iPhone graba en formato M4A (AAC); ConverNauta lo convierte a MP3 directamente en tu navegador manteniendo total confidencialidad."
+          }
+        ]
+      },
+      "en": {
+        "shortLabel": "M4A to MP3",
+        "pill": "iPhone & Mac Voice Memos • JoApps",
+        "title": "Convert M4A (iPhone Voice Memos) to MP3 Free — ConverNauta",
+        "description": "Convert Apple .m4a recordings from iPhone, Mac, or Android to universal MP3 locally in your browser.",
+        "h1Before": "Convert ",
+        "h1Highlight": "M4A to MP3",
+        "h1After": " privately and instantly.",
+        "subtitle": "Turn Apple Voice Memos (.m4a) into universally playable MP3 files with optional start/end trimming.",
+        "faqs": [
+          {
+            "q": "Does it work with iPhone Voice Memos?",
+            "a": "Yes. iPhones record in M4A (AAC); ConverNauta converts them to MP3 right in your browser with complete privacy."
+          }
+        ]
+      }
+    }
+  ]
+}

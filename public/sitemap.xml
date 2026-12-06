@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://convernauta.joapps.com.ar</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/heic-a-jpg</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/heic-a-jpg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/heic-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/heic-a-jpg" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/heic-to-jpg</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/heic-a-jpg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/heic-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/heic-a-jpg" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/png-a-webp</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/png-a-webp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/png-a-webp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/png-to-webp</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/png-a-webp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/png-to-webp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/png-a-webp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/webp-a-jpg</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/webp-a-jpg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/webp-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/webp-a-jpg" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/webp-to-jpg</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/webp-a-jpg" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/webp-to-jpg" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/webp-a-jpg" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/webp-a-png</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/webp-a-png" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/webp-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/webp-a-png" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/webp-to-png</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/webp-a-png" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/webp-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/webp-a-png" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/jpg-a-png</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/jpg-a-png" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/jpg-a-png" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/jpg-to-png</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/jpg-a-png" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/jpg-to-png" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/jpg-a-png" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/imagen-a-ico</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/imagen-a-ico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/image-to-ico" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/imagen-a-ico" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/image-to-ico</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/imagen-a-ico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/image-to-ico" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/imagen-a-ico" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/sticker-whatsapp</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/sticker-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/whatsapp-sticker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/sticker-whatsapp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/whatsapp-sticker</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/sticker-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/whatsapp-sticker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/sticker-whatsapp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/mp4-a-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp4-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp4-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp4-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/mp4-to-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp4-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp4-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp4-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/video-a-gif</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/video-a-gif" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/video-to-gif" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/video-a-gif" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/video-to-gif</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/video-a-gif" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/video-to-gif" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/video-a-gif" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/comprimir-video-whatsapp</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/comprimir-video-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/compress-video-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/comprimir-video-whatsapp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/compress-video-whatsapp</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/comprimir-video-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/compress-video-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/comprimir-video-whatsapp" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/comprimir-video-discord</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/comprimir-video-discord" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/compress-video-discord" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/comprimir-video-discord" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/compress-video-discord</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/comprimir-video-discord" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/compress-video-discord" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/comprimir-video-discord" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/mp4-a-webm</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp4-a-webm" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp4-to-webm" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp4-a-webm" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/mp4-to-webm</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp4-a-webm" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp4-to-webm" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp4-a-webm" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/wav-a-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/wav-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/wav-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/wav-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/wav-to-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/wav-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/wav-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/wav-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/mp3-a-wav</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp3-a-wav" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp3-to-wav" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp3-a-wav" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/mp3-to-wav</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/mp3-a-wav" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/mp3-to-wav" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/mp3-a-wav" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/ogg-a-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/ogg-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/ogg-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/ogg-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/ogg-to-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/ogg-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/ogg-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/ogg-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/flac-a-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/flac-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/flac-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/flac-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/flac-to-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/flac-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/flac-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/flac-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/m4a-a-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/m4a-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/m4a-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/m4a-a-mp3" />
+  </url>
+  <url>
+    <loc>https://convernauta.joapps.com.ar/en/m4a-to-mp3</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://convernauta.joapps.com.ar/m4a-a-mp3" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://convernauta.joapps.com.ar/en/m4a-to-mp3" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://convernauta.joapps.com.ar/m4a-a-mp3" />
+  </url>
+</urlset>
