@@ -483,7 +483,7 @@ export function App() {
         />
       </main>
 
-      <Footer t={t} onOpenWhatsNew={() => setWhatsNewOpen(true)} />
+      <Footer lang={lang} t={t} onOpenWhatsNew={() => setWhatsNewOpen(true)} />
 
       <CompareModal
         item={compareItem}
