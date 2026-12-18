@@ -149,7 +149,7 @@ export const Footer: React.FC<FooterProps> = ({ lang, t, onOpenWhatsNew }) => {
         {/* Bottom Version Bar */}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-border/50 pt-4 text-[11px] text-muted-foreground">
           <span>ConverNauta V1.0 • Local-First Media Engine</span>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <a
               href={`https://joapps.com.ar${langSuffix}`}
               target="_blank"

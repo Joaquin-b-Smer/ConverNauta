@@ -115,7 +115,7 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Right: Desktop badges, ES/EN toggle, Theme button */}
         <div className="hidden items-center gap-2.5 justify-self-end md:flex lg:gap-3">
-          <span className="hidden items-center gap-1.5 rounded-full border border-[#FACC15]/40 bg-[#FACC15]/12 px-2.5 py-1 text-xs font-medium text-[#B45309] dark:text-[#FACC15] xl:inline-flex">
+          <span className="hidden items-center gap-1.5 whitespace-nowrap rounded-full border border-[#FACC15]/40 bg-[#FACC15]/12 px-2.5 py-1 text-xs font-medium text-[#B45309] dark:text-[#FACC15] 2xl:inline-flex">
             <Sparkles className="h-3.5 w-3.5" />
             {t.badgeFreeNoServer}
           </span>
