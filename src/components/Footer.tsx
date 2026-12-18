@@ -1,5 +1,5 @@
 import React from 'react';
-import { AudioWaveform, Compass, ExternalLink, FileText, Globe, Home, Mic, ShieldCheck, Sparkles, X } from 'lucide-react';
+import { AudioWaveform, Compass, ExternalLink, FileText, Globe, Home, Instagram, Mic, ShieldCheck, Sparkles, X } from 'lucide-react';
 import { Translations } from '../i18n/translations';
 import { Language } from '../types/media';
 
@@ -43,6 +43,12 @@ export const Footer: React.FC<FooterProps> = ({ lang, t, onOpenWhatsNew }) => {
       name: t.ecosystemApps.modinauta.name,
       desc: t.ecosystemApps.modinauta.desc,
       Icon: Home,
+    },
+    {
+      href: 'https://verinauta.joapps.com.ar/',
+      name: t.ecosystemApps.verinauta.name,
+      desc: t.ecosystemApps.verinauta.desc,
+      Icon: Instagram,
     },
   ];
 
@@ -96,7 +102,7 @@ export const Footer: React.FC<FooterProps> = ({ lang, t, onOpenWhatsNew }) => {
           </p>
           <nav
             aria-label={t.ecosystemTitle}
-            className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5"
+            className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
           >
             {sisterApps.map(({ href, name, desc, Icon }) => (
               <a
@@ -187,6 +193,15 @@ export const Footer: React.FC<FooterProps> = ({ lang, t, onOpenWhatsNew }) => {
               className="font-medium text-muted-foreground transition-colors hover:text-[#CA8A04] dark:hover:text-[#FACC15]"
             >
               ModiNauta
+            </a>
+            <span>•</span>
+            <a
+              href="https://verinauta.joapps.com.ar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-muted-foreground transition-colors hover:text-[#CA8A04] dark:hover:text-[#FACC15]"
+            >
+              VeriNauta
             </a>
           </div>
         </div>
