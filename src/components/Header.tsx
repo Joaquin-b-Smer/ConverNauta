@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Compass, Menu, Moon, Sparkles, Sun, X } from 'lucide-react';
 import { Language, Theme } from '../types/media';
 import { Translations } from '../i18n/translations';
+import { SupportPill } from './SupportPrompt';
 
 interface HeaderProps {
   lang: Language;
@@ -119,6 +120,8 @@ export const Header: React.FC<HeaderProps> = ({
             {t.badgeFreeNoServer}
           </span>
 
+          <SupportPill lang={lang} appName="ConverNauta" />
+
           {renderLangToggle()}
 
           <button
@@ -169,6 +172,14 @@ export const Header: React.FC<HeaderProps> = ({
               <span>{t.menuAllTools}</span>
               <span className="text-[#CA8A04] dark:text-[#FACC15]">→</span>
             </a>
+
+            <SupportPill
+              lang={lang}
+              appName="ConverNauta"
+              variant="mobile"
+              placement="mobile_menu_pill"
+              onAfterClick={() => setMobileMenuOpen(false)}
+            />
 
             <div className="flex items-center justify-between rounded-xl border border-border bg-card px-3.5 py-2.5">
               <span className="text-sm font-semibold text-foreground">{t.menuLanguage}</span>

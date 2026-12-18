@@ -31,6 +31,7 @@ import { PresetGrid } from './components/PresetGrid';
 import { SeoFaqSection } from './components/SeoFaqSection';
 import { CompareModal } from './components/CompareModal';
 import { Footer, WhatsNewModal } from './components/Footer';
+import { SupportToast, triggerSupportPrompt } from './components/SupportPrompt';
 
 function presetFromRoute(route: SeoRouteDef): SmartPreset | null {
   if (route.presetId) {
@@ -212,6 +213,7 @@ export function App() {
             : it
         )
       );
+      triggerSupportPrompt(1800);
     } catch (err) {
       const message = err instanceof Error ? err.message : 'Conversion failed';
       setItems((prev) =>
@@ -502,6 +504,16 @@ export function App() {
           ✨ {toastMsg}
         </div>
       )}
+
+      <SupportToast
+        lang={lang}
+        appName="ConverNauta"
+        titleEs="¡Conversión lista!"
+        titleEn="Conversion complete!"
+        bodyEs="ConverNauta funciona 100% local, gratis y sin marcas de agua. Si te sirvió, podés apoyarnos."
+        bodyEn="ConverNauta runs 100% locally, free and watermark-free. If it helped, support us."
+        bottomClass={toastMsg ? 'bottom-16' : 'bottom-5'}
+      />
     </div>
   );
 }

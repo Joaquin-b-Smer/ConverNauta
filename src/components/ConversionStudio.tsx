@@ -17,6 +17,7 @@ import {
 import { Translations } from '../i18n/translations';
 import { getFormatsForCategory } from '../lib/formats';
 import { ConversionCard } from './ConversionCard';
+import { SupportInlineHint } from './SupportPrompt';
 
 interface ConversionStudioProps {
   items: MediaQueueItem[];
@@ -197,6 +198,18 @@ export const ConversionStudio: React.FC<ConversionStudioProps> = ({
         )}
 
         {/* Queue Cards */}
+        {(isBatchRunning || items.some((i) => i.status === 'converting')) && (
+          <div className="mt-3 rounded-xl border border-[#FACC15]/25 bg-[#FACC15]/[0.06] px-3 py-2">
+            <SupportInlineHint
+              lang={lang}
+              appName="ConverNauta"
+              className="w-full"
+              messageEs="Convirtiendo 100% local en tu navegador, gratis. Si te sirve,"
+              messageEn="Converting 100% locally in your browser for free. If it helps,"
+            />
+          </div>
+        )}
+
         <div className="mt-4 space-y-3">
           {items.map((item) => (
             <ConversionCard
