@@ -143,7 +143,34 @@ export const Footer: React.FC<FooterProps> = ({ lang, t, onOpenWhatsNew }) => {
             </a>
             . {t.footerRights}
           </p>
-          <p>{t.footerMadeWith}</p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <a
+              href={lang === 'en' ? 'https://joapps.com.ar/en/privacy' : 'https://joapps.com.ar/privacidad'}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[#CA8A04] dark:hover:text-[#FACC15]"
+            >
+              {lang === 'en' ? 'Privacy' : 'Privacidad'}
+            </a>
+            <a
+              href={lang === 'en' ? 'https://joapps.com.ar/en/terms' : 'https://joapps.com.ar/terminos'}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[#CA8A04] dark:hover:text-[#FACC15]"
+            >
+              {lang === 'en' ? 'Terms' : 'Términos'}
+            </a>
+            <a
+              href={`https://joapps.com.ar${langSuffix}#contacto`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[#CA8A04] dark:hover:text-[#FACC15]"
+            >
+              {lang === 'en' ? 'Contact' : 'Contacto'}
+            </a>
+            <span>•</span>
+            <p>{t.footerMadeWith}</p>
+          </div>
         </div>
 
         {/* Bottom Version Bar */}
